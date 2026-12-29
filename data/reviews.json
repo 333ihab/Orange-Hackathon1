@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Nora",
+    "initials": "NO",
+    "pathway": "Génie informatique",
+    "institutionType": "École d'ingénieurs (exemple)",
+    "experience": "J'ai apprécié les projets pratiques réalisés en équipe.",
+    "advantages": "Cours proches du marché du travail et encadrement de projets.",
+    "difficulties": "Les premiers semestres demandent beaucoup d'organisation.",
+    "advice": "Commence à pratiquer la programmation avant l'entrée dans la formation.",
+    "rating": 5
+  },
+  {
+    "name": "Adam",
+    "initials": "AM",
+    "pathway": "Gestion et Commerce",
+    "institutionType": "École de commerce (exemple)",
+    "experience": "Les études m'ont permis de découvrir le commerce, la finance et le travail collectif.",
+    "advantages": "Travaux pratiques, stages et échanges avec des professionnels.",
+    "difficulties": "Il faut gérer plusieurs projets avec des échéances rapprochées.",
+    "advice": "Cherche un stage tôt et développe ton réseau professionnel progressivement.",
+    "rating": 5
+  },
+  {
+    "name": "Salma",
+    "initials": "SL",
+    "pathway": "Médecine",
+    "institutionType": "Faculté de médecine (exemple)",
+    "experience": "La formation a confirmé mon intérêt pour l'accompagnement des patients.",
+    "advantages": "Enseignement structuré et apprentissage directement lié à la santé.",
+    "difficulties": "Le volume de travail est élevé et les examens nécessitent une préparation régulière.",
+    "advice": "Évalue ta motivation pour les longues études et garde des habitudes de travail constantes.",
+    "rating": 4
+  }
+]
